@@ -1154,6 +1154,131 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+3.3V"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+3.3V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+3.3V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power)
 			(pin_numbers
@@ -1310,6 +1435,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 86.36) (xy 88.9 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a3bb6c4-95ef-456e-b7b7-c970b61a8a34")
+	)
+	(wire
+		(pts
 			(xy 121.92 58.42) (xy 127 58.42)
 		)
 		(stroke
@@ -1347,6 +1482,16 @@
 			(type default)
 		)
 		(uuid "3b511d6a-047f-4dfd-be49-1f9a4e33b3f9")
+	)
+	(wire
+		(pts
+			(xy 85.09 78.74) (xy 88.9 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cc84671-0ab7-4654-9e20-937a59a20c03")
 	)
 	(wire
 		(pts
@@ -1500,6 +1645,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 81.28) (xy 88.9 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0fe160f-eaae-4c8b-a83b-01c7adb517e3")
+	)
+	(wire
+		(pts
 			(xy 71.12 44.45) (xy 71.12 48.26)
 		)
 		(stroke
@@ -1507,6 +1662,16 @@
 			(type default)
 		)
 		(uuid "c8e1d384-35c7-4239-bd93-3726828ba73f")
+	)
+	(wire
+		(pts
+			(xy 85.09 83.82) (xy 88.9 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9525300-b5cd-4c64-b74d-64f32c5099e9")
 	)
 	(wire
 		(pts
@@ -1828,27 +1993,16 @@
 		)
 		(uuid "f339d62f-3e5a-476c-b1de-ffcf587f46fc")
 	)
-	(global_label "3.3V"
+	(hierarchical_label "GPIO_B"
 		(shape input)
-		(at 58.42 44.45 180)
-		(fields_autoplaced yes)
+		(at 88.9 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "1873dad9-f1bd-4d67-9bda-d29621bc13cb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 51.3224 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
+		(uuid "06063d02-58f8-459f-9b44-54a611305a7a")
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape input)
@@ -1872,9 +2026,9 @@
 		)
 		(uuid "22833ce0-a697-471d-883e-b9de8074b0c5")
 	)
-	(hierarchical_label "CONTROL_5V"
+	(hierarchical_label "GPIO_A"
 		(shape input)
-		(at 130.81 115.57 0)
+		(at 88.9 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1938,16 +2092,16 @@
 		)
 		(uuid "5966fd64-1c12-46c7-97d1-2fc7c888d3e9")
 	)
-	(hierarchical_label "CONTROL_KILL"
+	(hierarchical_label "GPIO_D"
 		(shape input)
-		(at 130.81 123.19 0)
+		(at 88.9 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "64842aa3-cac1-4e9b-b652-fbd40fdc456e")
+		(uuid "8415cbaa-64b2-45cc-86d9-34ce0eea046f")
 	)
 	(hierarchical_label "ICSP_MOSI"
 		(shape input)
@@ -1959,17 +2113,6 @@
 			(justify left)
 		)
 		(uuid "854882d7-8fc4-4b0e-887e-7a7b6c6f500d")
-	)
-	(hierarchical_label "PROBE_KILL"
-		(shape input)
-		(at 132.08 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "961b7317-9107-4381-8359-9847a65c9116")
 	)
 	(hierarchical_label "UART_RX"
 		(shape input)
@@ -2015,17 +2158,6 @@
 		)
 		(uuid "ccba839c-25ab-46b4-a6a4-3352ae7dff54")
 	)
-	(hierarchical_label "CONTROL_3.3V"
-		(shape input)
-		(at 130.81 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dc58702b-b918-4eb7-928a-81daf76dec5d")
-	)
 	(hierarchical_label "UART_TX"
 		(shape input)
 		(at 88.9 99.06 0)
@@ -2058,6 +2190,17 @@
 			(justify left)
 		)
 		(uuid "e9dedf05-440c-4d3c-a776-1580b9322686")
+	)
+	(hierarchical_label "GPIO_C"
+		(shape input)
+		(at 88.9 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fe1cd32e-9c75-4a5a-a6b2-133bd2f68df6")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2392,6 +2535,72 @@
 			(project "tardigrade_uart_bridge"
 				(path "/57ceeace-a0a4-4368-ac37-c710a76ecbf9/12510bf3-4fa3-49be-9992-ec73c366f329"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 58.42 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "545db993-f895-4406-9a5a-75ab7b75f78b")
+		(property "Reference" "#PWR022"
+			(at 58.42 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 58.42 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 58.42 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7e7b6883-6484-4747-8be9-dcc4b490c12b")
+		)
+		(instances
+			(project ""
+				(path "/57ceeace-a0a4-4368-ac37-c710a76ecbf9/12510bf3-4fa3-49be-9992-ec73c366f329"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
